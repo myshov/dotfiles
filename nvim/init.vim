@@ -22,7 +22,6 @@ set visualbell                  "No sounds
 set autoread                    "Reload files changed outside vim
 set laststatus=2                "Always display the status line
 set hidden                      "Hide buffer instead of closing it
-set pastetoggle=<F2>            "Paste without being smart
 
 " Swap file and backups
 
@@ -71,15 +70,12 @@ set ignorecase
 set showmatch
 set smartcase
 
-" Terminal
-
-set termencoding=utf-8
-
 " Colors
 
 syntax enable
 set cursorline
 set background=dark
+set notermguicolors
 " Workaround a problem with solarized and vim-gitgutter.
 " https://github.com/airblade/vim-gitgutter/issues/696
 autocmd ColorScheme * highlight! link SignColumn LineNr
