@@ -62,3 +62,12 @@ export OS DOTFILES_DIR EXTRA_DIR
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
 alias vim="nvim"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
+export PATH="/Users/myshov/.rd/bin:$PATH"
+### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)
+export PATH="$HOME/.local/bin:$PATH"

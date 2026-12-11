@@ -229,6 +229,7 @@ nmap <leader>lpn :let @" = join([expand("%:p"), line(".")], ":")<cr>
 nmap <F10> :CtrlPBuffer<CR>
 nmap <F9> :e project.txt<CR>
 nmap <F8> <leader>ln
+nmap <F1> :w<CR>
 map gf gF
 
 " DelimitMate
@@ -257,7 +258,7 @@ let g:syntastic_javascript_checkers = ['eslint']
 
 " Include path for C programs
 
-set path+=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/
+set path+=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk/usr/include/
 
 " Code folding for JavaScript
 
@@ -306,6 +307,7 @@ inoremap <silent><expr> <S-Tab>
       \ coc#pum#visible() ? coc#pum#prev(1) :
       \ CheckBackspace() ? "\<Tab>" :
       \ coc#refresh()
+inoremap <silent><expr> <F3> coc#refresh()
 
 " Use <c-space> to trigger completion.
 if has('nvim')

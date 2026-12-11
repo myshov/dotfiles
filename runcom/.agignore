@@ -2,3 +2,4 @@
 node_modules
 .webpack
 packages/web/public/pdfjs
+.playwright-artifacts*

@@ -18,6 +18,7 @@ prepend-path "/opt/homebrew/sbin"
 is-executable brew && prepend-path "$(brew --prefix coreutils)/libexec/gnubin"
 prepend-path "$HOME/.volta/bin"
 prepend-path "$HOME/.rd/bin"
+prepend-path "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/"
 
 # Remove duplicates (preserving prepended items)
 # Source: http://unix.stackexchange.com/a/40755
