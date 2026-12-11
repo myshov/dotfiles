@@ -11,7 +11,7 @@ call plug#begin(expand('$NVIMCONFIGS/plugged'))
 Plug 'scrooloose/nerdtree'
 Plug 'scrooloose/nerdcommenter'
 Plug 'ctrlpvim/ctrlp.vim'
-Plug 'bling/vim-airline'
+Plug 'vim-airline/vim-airline'
 Plug 'vim-airline/vim-airline-themes'
 Plug 'terryma/vim-multiple-cursors'
 Plug 'rbgrouleff/bclose.vim'
@@ -34,7 +34,8 @@ Plug 'airblade/vim-gitgutter'
 " Syntax hightlighting & colors
 
 Plug 'scrooloose/syntastic'
-Plug 'altercation/vim-colors-solarized'
+Plug 'calind/selenized.nvim'
+" Plug 'altercation/vim-colors-solarized'
 Plug 'trusktr/seti.vim'
 Plug 'myshov/vim-color-smycking'
 
